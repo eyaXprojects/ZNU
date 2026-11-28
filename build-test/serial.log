@@ -1,0 +1,31 @@
+
+ZNU (Zone Is Not Unix) kernel 0.1.0-m1, x86_64
+
+[ INFO] bootloader: Limine 8.7.0
+[ INFO] framebuffer: 1280x800, 32 bpp, pitch 5120, at 0xffff8000fd000000
+[ INFO] kernel image: 0xffffffff80000000-0xffffffff80015000
+[ INFO]   text   0xffffffff80001000-0xffffffff800023bc
+[ INFO]   rodata 0xffffffff80003000-0xffffffff8000385e
+[ INFO]   data   0xffffffff80004000-0xffffffff800140a0
+[ INFO] HHDM offset: ffff800000000000
+[ INFO] cpu: vendor "AuthenticAMD" cr0=80010011 cr3=ff61000 cr4=20 efer=d00
+[ INFO] memory map: 16 regions
+        [ 0] 0000000000001000-0000000000052fff bootloader reclaimable
+        [ 1] 0000000000053000-000000000009efff usable
+        [ 2] 000000000009fc00-000000000009ffff reserved
+        [ 3] 00000000000f0000-00000000000fffff reserved
+        [ 4] 0000000000100000-000000000ff01fff usable
+        [ 5] 000000000ff02000-000000000ff04fff bootloader reclaimable
+        [ 6] 000000000ff05000-000000000ff19fff kernel and modules
+        [ 7] 000000000ff1a000-000000000ff2dfff bootloader reclaimable
+        [ 8] 000000000ff2e000-000000000ff48fff usable
+        [ 9] 000000000ff49000-000000000ffdefff bootloader reclaimable
+        [10] 000000000ffdf000-000000000fffffff reserved
+        [11] 00000000b0000000-00000000bfffffff reserved
+        [12] 00000000fd000000-00000000fd3e7fff framebuffer
+        [13] 00000000fed1c000-00000000fed1ffff reserved
+        [14] 00000000fffc0000-00000000ffffffff reserved
+        [15] 000000fd00000000-000000ffffffffff reserved
+[ INFO] usable RAM: 254 MiB
+[ INFO] ZNU: M1 boot OK
+[ INFO] no interrupt handling yet (Milestone 2); halting CPU
